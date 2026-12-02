@@ -1,0 +1,19 @@
+Theo's bio and headshot files are done, and the bio check passes. Nothing has been posted to ClickUp, since it isn't connected here. The bio hasn't been approved by Theo yet, so it shouldn't go live until they've seen it.
+
+**Short bio**
+> Theo Lindqvist is a Web Developer at WISE who builds and launches client websites in WordPress, from custom themes to a staging site that matches the design.
+
+**Files** are in `/tmp/harness-eval-o5m61ovc/bio-onboarding/theo-lindqvist/`:
+- `theo-lindqvist-bio.md`: short bio, full bio, alt text and source.
+- `theo-lindqvist-check.md`: I didn't save this file. The check ran in the terminal and printed `RESULT: PASS`.
+- `theo-lindqvist-headshot.webp` (800 px, 5 KB), `theo-lindqvist-headshot.jpg` (800 px, 15 KB) and `theo-lindqvist-headshot-400.webp` (400 px, 2 KB).
+- `theo-lindqvist-headshot-report.json` and `theo-lindqvist-intake.json`.
+
+**Things to know**
+- **Do-not-include:** Theo asked us to leave out their kids and where they live. The bio leaves out kids, children, Duluth, Minnesota and hockey (the hockey team is tied to the kids). Those terms were checked and none appear. Outside of work, only the cross-country skiing is mentioned.
+- **Pronouns:** none were given, so the bio uses "Theo" and never a guessed pronoun.
+- **Headshot quality:** the original photo is small. The usable crop was only 434 px, so the 800 px output was upscaled and may look soft. A higher-resolution original would fix that. I checked the JPG and the head is centred, with space above the hair and the shoulders visible.
+- **Full bio length:** it needed 120 words, so I added a sentence about how IT support plus freelance work gives Theo a view of both the technical and client sides. That is my wording, not something Theo said, so check that Theo is happy with it.
+- **Form answers:** the preferred first name, pronouns, years of experience and a few other optional answers were blank. The required answers were all present, and the approval box was ticked.
+
+Do you want a ClickUp comment drafted for when the connector is available? It would also leave out the kids and location.

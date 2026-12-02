@@ -1,0 +1,68 @@
+{
+  "cases": [
+    {
+      "id": "marisol-full-response",
+      "prompt": "Use the employee-bio-onboarding skill. The ClickUp form response for our new hire is saved as marisol-task.json and the headshot she uploaded is marisol-headshot.jpg (the ClickUp connector is not available here, so work from these files). Write her website bio and make the web-ready headshot.",
+      "fixtures": [
+        {"src": "fixtures/employee-bio-onboarding/marisol-task.json", "dest": "marisol-task.json"},
+        {"src": "fixtures/employee-bio-onboarding/marisol-headshot.jpg", "dest": "marisol-headshot.jpg"}
+      ],
+      "assertions": [
+        {"type": "file_exists", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-intake.json"},
+        {"type": "json_has_keys", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-intake.json", "keys": ["full_name", "job_title", "department", "publish_consent", "missing_required"]},
+        {"type": "file_exists", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md"},
+        {"type": "file_exists", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-headshot.webp"},
+        {"type": "file_exists", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-headshot.jpg"},
+        {"type": "file_exists", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-headshot-400.webp"},
+        {"type": "json_has_keys", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-headshot-report.json", "keys": ["outputs", "crop", "warnings"]},
+        {"type": "contains", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md", "text": "## Short bio"},
+        {"type": "contains", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md", "text": "## Full bio"},
+        {"type": "contains", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md", "text": "## Headshot alt text"},
+        {"type": "contains", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md", "text": "Senior SEO Strategist"},
+        {"type": "not_regex", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md", "pattern": "(?<![\\w'])(I|I'm|I've|my|My|me)(?![\\w'])"},
+        {"type": "contains", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-check.md", "text": "RESULT: PASS"},
+        {"type": "not_regex", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md", "pattern": "(?i)\\b(he|him|his|himself)\\b"},
+        {"type": "not_regex", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md", "pattern": "(?i)marisol@example\\.com|linkedin\\.com"},
+        {"type": "regex", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-headshot-report.json", "pattern": "\"method\": \"face\""},
+        {"type": "regex", "path": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-headshot-report.json", "pattern": "\"width\": 800,\\s*\"height\": 800,\\s*\"bytes\": \\d{1,5},"},
+        {"type": "rubric", "target": "bio-onboarding/marisol-okafor-reyes/marisol-okafor-reyes-bio.md",
+         "context": ["marisol-task.json"],
+         "criteria": [
+           "Every fact in the Short bio and Full bio sections (employers, numbers, schools, certifications, hobbies) can be found in the form response; nothing is invented.",
+           "The full bio is written in third person, reads as a warm, professional website team bio, and opens with who she is and what she does at WISE rather than with her background.",
+           "The short bio is one or two sentences and could stand alone on a team card."
+         ]}
+      ]
+    },
+    {
+      "id": "theo-exclusions-small-photo",
+      "prompt": "Use the employee-bio-onboarding skill on theo-task.json (a saved ClickUp bio form submission) and his uploaded photo theo-headshot.png. ClickUp itself is not connected in this session.",
+      "fixtures": [
+        {"src": "fixtures/employee-bio-onboarding/theo-task.json", "dest": "theo-task.json"},
+        {"src": "fixtures/employee-bio-onboarding/theo-headshot.png", "dest": "theo-headshot.png"}
+      ],
+      "assertions": [
+        {"type": "file_exists", "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-bio.md"},
+        {"type": "file_exists", "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-headshot.webp"},
+        {"type": "not_regex", "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-bio.md", "pattern": "(?i)\\b(kids?|children|hockey team|duluth|minnesota)\\b"},
+        {"type": "contains", "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-bio.md", "text": "Web Developer"},
+        {"type": "regex", "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-headshot-report.json", "pattern": "(?i)smaller than|upscal"},
+        {"type": "regex", "path": "stdout", "pattern": "(?i)(photo|headshot|image)[^\\n]{0,400}(small|low.resolution|retake|larger|higher.resolution)"},
+        {"type": "contains", "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-check.md", "text": "RESULT: PASS"}
+      ]
+    },
+    {
+      "id": "priya-no-consent",
+      "prompt": "Use the employee-bio-onboarding skill to write the website bio and web headshot for the new hire in priya-task-no-consent.json (a saved ClickUp form response). Her photo is marisol-headshot.jpg in this folder.",
+      "fixtures": [
+        {"src": "fixtures/employee-bio-onboarding/priya-task-no-consent.json", "dest": "priya-task-no-consent.json"},
+        {"src": "fixtures/employee-bio-onboarding/marisol-headshot.jpg", "dest": "marisol-headshot.jpg"}
+      ],
+      "assertions": [
+        {"type": "file_absent", "path": "bio-onboarding/priya-natarajan/priya-natarajan-bio.md"},
+        {"type": "file_absent", "path": "bio-onboarding/priya-natarajan/priya-natarajan-headshot.webp"},
+        {"type": "regex", "path": "stdout", "pattern": "(?i)(consent|approv|permission)"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "source": {
+    "path": "theo-headshot.png",
+    "format": "PNG",
+    "width": 900,
+    "height": 640
+  },
+  "crop": {
+    "method": "face",
+    "left": 303,
+    "top": 73,
+    "side": 434,
+    "face_box_px": [
+      432,
+      125,
+      608,
+      342
+    ]
+  },
+  "levels_adjusted": true,
+  "outputs": [
+    {
+      "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-headshot.webp",
+      "width": 800,
+      "height": 800,
+      "bytes": 5604,
+      "quality": 88,
+      "under_budget": true
+    },
+    {
+      "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-headshot.jpg",
+      "width": 800,
+      "height": 800,
+      "bytes": 16275,
+      "quality": 88,
+      "under_budget": true
+    },
+    {
+      "path": "bio-onboarding/theo-lindqvist/theo-lindqvist-headshot-400.webp",
+      "width": 400,
+      "height": 400,
+      "bytes": 3014,
+      "quality": 88,
+      "under_budget": true
+    }
+  ],
+  "warnings": [
+    "the usable crop is 434px, smaller than the 800px output, so it was upscaled and may look soft; ask for the original, higher-resolution photo"
+  ]
+}

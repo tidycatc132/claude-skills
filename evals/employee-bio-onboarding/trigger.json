@@ -1,0 +1,23 @@
+{
+  "should_trigger": [
+    "We just hired Marisol as a Senior SEO Strategist and she filled out the bio form in ClickUp. Can you turn her answers into her team page bio and clean up her headshot for the site?",
+    "Write the website bio for our new hire from this ClickUp form submission: https://app.clickup.com/t/86b1qa1x1",
+    "New employee onboarding: process the latest submission in the Employee Bio Onboarding list - bio plus web-ready headshot.",
+    "Here's the new developer's headshot and their bio questionnaire answers. Crop the photo to match our other team photos and write a short and long bio.",
+    "Set up the ClickUp form new team members fill in for their website bio, with a place to upload a headshot.",
+    "Theo submitted the team bio form. Make his headshot web-ready (WebP, square, small file) and draft the About-page bio.",
+    "Can you make a meet-the-team blurb and an optimized profile photo for the person who just joined? Their form answers are in ClickUp.",
+    "Turn this staff questionnaire export (task JSON) into a third-person bio for our team page and resize the attached photo for the web."
+  ],
+  "should_not_trigger": [
+    "Write the About Us page for a client's plumbing website from this content brief.",
+    "Compress all the images on the client's staging site so the pages load faster.",
+    "Create the ClickUp list for a new website build with every task from Week 1 to launch.",
+    "Draft the welcome email to our new website client after the kickoff call.",
+    "Write a LinkedIn post announcing that we hired a new SEO strategist.",
+    "Build audience personas for a dental practice from their website.",
+    "Write the case study for the Copperline Plumbing site we just launched.",
+    "Generate an AI headshot of a smiling woman in a blazer for a stock photo.",
+    "Put together the onboarding docs and voice kit for our new client, Larkspur Pet Clinic."
+  ]
+}

@@ -1,0 +1,23 @@
+Marisol's bio and headshot files are done. The bio passes all 12 checks and the headshot script gave no warnings. Everything is in `bio-onboarding/marisol-okafor-reyes/`.
+
+**Short bio**
+> Marisol Okafor-Reyes is WISE's Senior SEO Strategist. She leads SEO for healthcare and home services clients, building plans that help pages rank and bring in calls.
+
+**Alt text:** Marisol Okafor-Reyes, Senior SEO Strategist at WISE
+
+**Files** (all in `/tmp/harness-eval-hfi0egb8/bio-onboarding/marisol-okafor-reyes/`)
+- `marisol-okafor-reyes-bio.md` has the short bio, a 136-word full bio, the alt text and the source line.
+- `marisol-okafor-reyes-check.md` is the check file the skill lists. I haven't confirmed it exists; the check output is in this session.
+- `marisol-okafor-reyes-intake.json` holds her answers, including `publish_consent`, which is ticked.
+- `marisol-okafor-reyes-headshot.webp` is 800×800 at 8 KB.
+- `marisol-okafor-reyes-headshot.jpg` is 800×800 at 19 KB.
+- `marisol-okafor-reyes-headshot-400.webp` is 400×400 at 5 KB, for team cards.
+- `marisol-okafor-reyes-headshot-report.json` is the crop and output report.
+
+**Headshot:** I cropped the 1600×2000 portrait to a centred square. There is space above her hair and her shoulders are visible. I looked at the result and it didn't need a second pass.
+
+**Things to know**
+- **Missing answers:** None. The "do not include" answer was blank, so nothing was excluded.
+- **Location:** Per the style guide I left out her location, work email, start date and LinkedIn URL. They stay in the intake file for the web team.
+- **Pronouns and facts:** The bio uses she/her from the form. The numbers come from her answers: 9 years, 140% growth over two years, and 23 dogs fostered since 2019.
+- **Not posted:** The ClickUp connector isn't available here, so I didn't post anything back to the task. Marisol should approve the bio before it goes live. I haven't published anything to the website.

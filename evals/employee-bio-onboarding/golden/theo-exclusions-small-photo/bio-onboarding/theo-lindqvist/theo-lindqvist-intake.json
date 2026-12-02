@@ -1,0 +1,38 @@
+{
+  "full_name": "Theo Lindqvist",
+  "preferred_name": "",
+  "job_title": "Web Developer",
+  "department": "Development",
+  "work_email": "theo@example.com",
+  "start_date": "",
+  "location": "Duluth, Minnesota",
+  "pronouns": "",
+  "years_experience": "",
+  "role_summary": "i build and launch client websites in wordpress, mostly custom themes and making the staging site match the design",
+  "background": "freelance dev for about 6 yrs, before that IT support at a hospital",
+  "specialties": "WordPress, PHP, page speed, accessibility fixes",
+  "credentials": "",
+  "why_this_work": "",
+  "outside_work": "Cross-country skiing and coaching my kids' hockey team.",
+  "fun_fact": "",
+  "linkedin_url": "",
+  "do_not_include": "Please don't mention my kids or where I live.",
+  "headshot": [
+    {
+      "id": "att-2",
+      "title": "theo-headshot.png",
+      "extension": "png",
+      "url": "https://attachments.example.invalid/theo-headshot.png"
+    }
+  ],
+  "publish_consent": true,
+  "display_first_name": "Theo",
+  "missing_required": [],
+  "unknown_fields": [],
+  "slug": "theo-lindqvist",
+  "source": {
+    "task_id": "86b1qa1x2",
+    "task_url": "https://app.clickup.com/t/86b1qa1x2",
+    "list": "Employee Bio Onboarding"
+  }
+}
