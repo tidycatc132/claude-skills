@@ -35,7 +35,7 @@
       "name": "agency-tools",
       "category": "agency",
       "source": "./plugins/agency-tools",
-      "description": "WISE skills outside the website build process: prospect digital audit for Sales, Google Ads audit and analysis, ClickUp progress sync, and sub-agent performance review."
+      "description": "WISE skills outside the website build process: prospect digital audit for Sales, Google Ads audit and analysis, ClickUp progress sync, sub-agent performance review, and new team member bio and headshot onboarding."
     },
     {
       "name": "paid-media-ops",

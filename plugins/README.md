@@ -19,7 +19,7 @@ Install the department plugins a person works in; `build-shared` holds the skill
 
 | Plugin | Skills | Folder |
 |---|---|---|
-| `agency-tools` | 5 | [agency-tools/](agency-tools/) |
+| `agency-tools` | 6 | [agency-tools/](agency-tools/) |
 
 ## Paid media
 

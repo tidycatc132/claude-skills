@@ -1,7 +1,0 @@
-I stopped without writing a bio or processing the headshot. Priya Natarajan's form response has the approval box ("I approve WISE publishing my bio and photo on the website") unticked, and the skill doesn't allow a bio or photo work without that consent.
-
-**What to do next:** Priya needs to resubmit the form with the box ticked, or confirm in writing that WISE can publish her bio and photo. Once that's in, I can run the bio and headshot.
-
-**Mismatch to check:** The form is for Priya Natarajan, but the photo file is `marisol-headshot.jpg` and her LinkedIn URL ends in `example-marisol`. The photo or link may belong to someone else, so please confirm the right photo before it's used.
-
-The parse step wrote only the intake file, `bio-onboarding/priya-natarajan/priya-natarajan-intake.json`. Everything else is untouched.
