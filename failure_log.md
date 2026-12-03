@@ -67,3 +67,9 @@ Template:
 - Root cause: sensor too loose (the inventory check never compared against the saved copy) and two copies of the slug rule drifting apart.
 - Evidence: pilot report findings 1 and 2; rerun of main's script on the same input: 1 saved row of 4.
 - Control added: recursive `--html-dir`, `check_kickoff.py --html-dir` row that fails on a missed page, one slug rule in both scripts, selftest cases in both skills.
+
+## 2026-12-02 employee-bio-onboarding - output eval runs stopped before the bio check
+- What happened: in two of three first output-eval runs the agent wrote the bio with a `cat > file <<EOF` heredoc or ran `d=...; python3 ... $d/...`; both were refused by the `python3 *` allow-list, and the agent stopped and reported the check as not run, so `<slug>-check.md` was never written.
+- Root cause: missing guide (the skill said "run them with python3" but not how plainly) meeting a restricted shell, the same one Cowork users can have.
+- Evidence: eval transcripts in this session ("Bash was denied partway through, so check_bio.py could not run").
+- Control added: SKILL.md says to save the bio with the Write tool and to run each script as one plain `python3 <skill folder>/scripts/...` command with no variables, `cd`, `&&` or pipes. Every later run wrote the check file (3 runs, 9 cases); the last two passed 3/3.
