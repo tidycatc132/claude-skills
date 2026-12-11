@@ -1,0 +1,22 @@
+# One entry per skill. `make new-skill` adds entries; `make validate` checks them.
+#
+# Fields per skill:
+#   plugin:       the plugin folder the skill lives in (required)
+#   phase:        optional label for grouping in TRIGGER_MATRIX.md
+#   owner:        who reviews changes to the skill
+#   data_sources: connectors it uses (se-ranking, seo-gets, gtmetrix, siteguru, composio, clickup)
+#   upstream:     skills whose handoff files it reads
+#   downstream:   skills it hands off to
+#   shared:       files from shared/ copied into its references/ by `make sync`
+#   last_review:  date the skill was last checked against current search behaviour
+
+marketplace:
+  name: wise-skills
+  owner: WISE Digital Partners
+  description: WISE Digital Partners plugins. Install only the plugins you use.
+
+bundle:
+  name: wise-skills-all
+  description: Every WISE skill in one plugin, for a single upload. Upload this or the separate plugins, never both.
+
+skills:

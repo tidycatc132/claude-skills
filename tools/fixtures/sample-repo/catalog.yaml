@@ -1,0 +1,24 @@
+# Test fixture catalog
+bundle:
+  name: sample-all
+  description: Fixture bundle.
+
+skills:
+  alpha-checker:
+    plugin: sample-plugin
+    phase: "1-research"
+    owner: "Fixture"
+    data_sources: [se-ranking]
+    upstream: []
+    downstream: [beta-reporter]
+    shared: [handoff-format.md]
+    last_review: "2026-12-11"
+  beta-reporter:
+    plugin: sample-plugin
+    phase: "6-governance"
+    owner: "Fixture"
+    data_sources: []
+    upstream: [alpha-checker]
+    downstream: []
+    shared: [handoff-format.md]
+    last_review: "2026-12-11"
