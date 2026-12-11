@@ -1,0 +1,82 @@
+[
+  {
+    "query": "fixture should-trigger query 0",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 1",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 2",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 3",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 4",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 5",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 6",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 7",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 8",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture should-trigger query 9",
+    "should_trigger": true
+  },
+  {
+    "query": "fixture near-miss query 0",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 1",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 2",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 3",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 4",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 5",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 6",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 7",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 8",
+    "should_trigger": false
+  },
+  {
+    "query": "fixture near-miss query 9",
+    "should_trigger": false
+  }
+]

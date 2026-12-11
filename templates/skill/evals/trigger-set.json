@@ -1,0 +1,10 @@
+[
+  {
+    "query": "TODO a realistic request that SHOULD use this skill",
+    "should_trigger": true
+  },
+  {
+    "query": "TODO a near-miss request that should NOT use this skill (shares words, needs something else)",
+    "should_trigger": false
+  }
+]

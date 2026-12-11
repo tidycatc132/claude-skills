@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: basic-case
+expected_outcome: |
+  Flags the duplicate "Home" title.

@@ -1,0 +1,8 @@
+{
+  "name": "sample-plugin",
+  "version": "1.0.0",
+  "description": "Fixture plugin used only to test the repo tools.",
+  "author": {
+    "name": "WISE Digital Partners"
+  }
+}

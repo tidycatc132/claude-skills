@@ -1,0 +1,10 @@
+{
+  "name": "wise-skills",
+  "owner": {
+    "name": "WISE Digital Partners"
+  },
+  "metadata": {
+    "description": "WISE Digital Partners plugins. Install only the plugins you use."
+  },
+  "plugins": []
+}
